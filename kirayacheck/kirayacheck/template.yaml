@@ -1,12 +1,34 @@
 AWSTemplateFormatVersion: '2010-09-09'
 Transform: AWS::Serverless-2016-10-31
+Parameters:
+  LlmApiKey:
+    Type: String
+    NoEcho: true
+    Default: ""
+    Description: Optional LLM API key for explaining high-risk clauses. Leave blank to use fixed tips.
+  LlmBaseUrl:
+    Type: String
+    Default: "https://api.openai.com/v1/chat/completions"
+    Description: OpenAI-compatible chat completions endpoint URL.
+  LlmModel:
+    Type: String
+    Default: "gpt-4o-mini"
+    Description: Model name sent to the LLM endpoint.
 Resources:
   App:
     Type: AWS::Serverless::Function
     Properties:
       PackageType: Image
-      MemorySize: 1024
-      Timeout: 30
+      MemorySize: 2048
+      Timeout: 60
+      Environment:
+        Variables:
+          LLM_API_KEY: !Ref LlmApiKey
+          LLM_BASE_URL: !Ref LlmBaseUrl
+          LLM_MODEL: !Ref LlmModel
+          MAX_CLAUSES: "30"
+          MAX_LLM_CLAUSES: "5"
+          MAX_LLM_CALLS: "10"
       FunctionUrlConfig:
         AuthType: NONE
     Metadata:

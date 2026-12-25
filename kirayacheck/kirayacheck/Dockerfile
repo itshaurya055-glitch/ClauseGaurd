@@ -1,5 +1,6 @@
 FROM public.ecr.aws/lambda/python:3.12
 COPY requirements.txt .
-RUN pip install -r requirements.txt
+RUN pip install --no-cache-dir -r requirements.txt
 COPY src/ ${LAMBDA_TASK_ROOT}/
+COPY model/ ${LAMBDA_TASK_ROOT}/model/
 CMD ["app.handler"]

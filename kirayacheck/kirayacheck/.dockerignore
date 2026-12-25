@@ -1,0 +1,9 @@
+.git/
+.aws-sam/
+training/
+data/
+**/__pycache__/
+*.pyc
+.env
+*.md
+samconfig.toml

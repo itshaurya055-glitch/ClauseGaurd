@@ -1,43 +1,181 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>KirayaCheck</title><style>
-:root{--paper:#eef3ea;--ink:#182a5c;--high:#ffc2b8;--check:#ffe680;--card:#fff}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,serif}
-main{max-width:46rem;margin:auto;padding:2rem 1rem}
-h1{font-size:2.4rem;line-height:1.15;border-bottom:3px double var(--ink);padding-bottom:1rem}
+:root{
+  --paper:#eef3ea;--ink:#182a5c;--card:#fff;--muted:#4f5d75;
+  --high-bg:#ffd8d2;--high-bd:#b42318;--high-tx:#7a1610;
+  --review-bg:#fff1c2;--review-bd:#b54708;--review-tx:#7a2e0e;
+  --ok-bg:#d8f3df;--ok-bd:#1d6f42;--ok-tx:#124a2b;
+  --other-bg:#e7ecf2;--other-bd:#64748b;--other-tx:#334155;
+}
+body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.6 Georgia,serif}
+main{max-width:48rem;margin:auto;padding:2rem 1rem 3.5rem}
+h1{font-size:2.2rem;line-height:1.15;border-bottom:3px double var(--ink);padding-bottom:.8rem;margin-bottom:.75rem}
+.notice{background:#fff8e1;border-left:4px solid #b54708;padding:.75rem 1rem;margin:.85rem 0 1.2rem;font:14px/1.45 system-ui,sans-serif;color:#5c2d06}
+.notice strong{color:#3d1d02}
+.file-row{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;font-family:system-ui,sans-serif}
 textarea{width:100%;height:11rem;box-sizing:border-box;font:inherit;padding:.8rem;border:1px solid var(--ink);background:var(--card)}
-button{font:inherit;background:var(--ink);color:#fff;border:0;padding:.6rem 1.4rem;cursor:pointer}
-article{background:var(--card);padding:1rem;margin-top:1rem}
-mark{background:none;color:inherit}.high mark{background:var(--high)}.check mark{background:var(--check)}
-small{display:block;margin-top:.5rem;font-family:system-ui,sans-serif}
+button{font:600 15px/1.2 system-ui,sans-serif;background:var(--ink);color:#fff;border:0;padding:.65rem 1.25rem;cursor:pointer;border-radius:4px}
+button.secondary{background:#fff;color:var(--ink);border:1px solid var(--ink)}
+button:disabled{opacity:.6;cursor:wait}
+.actions{display:flex;gap:.75rem;align-items:center;flex-wrap:wrap;margin-top:.75rem}
+.summary{margin-top:1.25rem;font:14px/1.5 system-ui,sans-serif;color:var(--muted)}
+.legend{display:flex;gap:.6rem;flex-wrap:wrap;margin:.75rem 0 0;font:13px/1.2 system-ui,sans-serif}
+.badge{display:inline-block;padding:.2rem .55rem;border-radius:999px;font:700 12px/1.2 system-ui,sans-serif;border:1px solid transparent;vertical-align:middle}
+.badge.high{background:var(--high-bg);color:var(--high-tx);border-color:var(--high-bd)}
+.badge.needs_review{background:var(--review-bg);color:var(--review-tx);border-color:var(--review-bd)}
+.badge.check{background:var(--ok-bg);color:var(--ok-tx);border-color:var(--ok-bd)}
+.badge.none{background:var(--other-bg);color:var(--other-tx);border-color:var(--other-bd)}
+article{background:var(--card);padding:1rem;margin-top:1rem;border-left:5px solid var(--other-bd);border-radius:4px}
+article.high{border-left-color:var(--high-bd)}
+article.needs_review{border-left-color:var(--review-bd)}
+article.check{border-left-color:var(--ok-bd)}
+article.none{border-left-color:var(--other-bd)}
+.card-head{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin-bottom:.45rem;font:13px/1.3 system-ui,sans-serif;color:var(--muted)}
+mark{background:none;color:inherit;padding:0 .12rem;border-radius:2px}
+article.high mark{background:var(--high-bg)}
+article.needs_review mark{background:var(--review-bg)}
+article.check mark{background:var(--ok-bg)}
+article.none mark{background:var(--other-bg)}
+.explain{display:block;margin-top:.6rem;font:14px/1.5 system-ui,sans-serif;color:#1e293b}
+.source-note{display:block;margin-top:.35rem;font:12px/1.4 system-ui,sans-serif;color:var(--muted)}
+#email-box{margin-top:1.5rem;padding:1rem;background:var(--card);border:1px solid var(--ink);border-radius:4px;display:none}
+#email-box h2{font:700 16px/1.3 system-ui,sans-serif;margin:0 0 .5rem}
+#email-text{height:12rem;font:14px/1.5 system-ui,sans-serif}
 </style></head><body><main>
 <h1>Read your rent agreement before you sign it</h1>
-<p>Upload a text PDF or paste the clauses. This is information, not legal advice.</p>
-<p><input type="file" id="file" accept=".pdf" aria-label="Rent agreement PDF"></p>
+<p>Upload a text PDF or paste clauses below.</p>
+<div class="notice">
+  <strong>Information only — not legal advice.</strong>
+  AI-generated summaries use <strong>unverified draft references</strong> and should not be treated as legal authority; check your state's tenancy law or consult a qualified lawyer.
+  <br><strong>Privacy notice:</strong> When AI explanations are enabled, text from flagged high-risk clauses is sent to an external LLM API to draft plain-English explanations. Remove personal names, addresses, phone numbers, and ID numbers first.
+</div>
+<p class="file-row">
+  <input type="file" id="file" accept=".pdf" aria-label="Rent agreement PDF">
+  <button type="button" id="clear-file" class="secondary" style="display:none">Clear PDF</button>
+</p>
 <textarea id="text" aria-label="Agreement text">1. The security deposit shall be forfeited if the tenant leaves early.
 
 2. The landlord may increase the rent at any time at his discretion.
 
 3. Either party may end this agreement with one month notice.</textarea>
-<p><button id="go">Check agreement</button></p><div id="out" aria-live="polite"></div></main>
+<div class="actions">
+  <button id="go">Check agreement</button>
+  <button type="button" id="draft-email" class="secondary" style="display:none">Draft negotiation email</button>
+</div>
+<div class="legend" aria-label="Risk legend">
+  <span class="badge high">High risk</span>
+  <span class="badge needs_review">Needs review</span>
+  <span class="badge check">Looks standard</span>
+  <span class="badge none">Other clause</span>
+</div>
+<div id="summary" class="summary" aria-live="polite"></div>
+<div id="out" aria-live="polite"></div>
+<section id="email-box" aria-label="Negotiation email draft">
+  <h2>Editable negotiation email</h2>
+  <p style="font:13px/1.4 system-ui,sans-serif;color:var(--muted);margin:0 0 .5rem">Review and edit this draft before sending. Remove any placeholders or adjust for your agreement.</p>
+  <textarea id="email-text" aria-label="Negotiation email draft text"></textarea>
+  <div class="actions">
+    <button type="button" id="copy-email">Copy email</button>
+    <span id="copy-status" style="font:13px system-ui,sans-serif;color:var(--ok-tx)"></span>
+  </div>
+</section>
+</main>
 <script>
 const $=id=>document.getElementById(id);
-const add=(parent,tag,text)=>{const e=document.createElement(tag);e.textContent=text;parent.appendChild(e);return e};
+const add=(parent,tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;parent.appendChild(e);return e};
 const b64=f=>new Promise(r=>{const x=new FileReader();x.onload=()=>r(x.result.split(",")[1]);x.readAsDataURL(f)});
+const LABELS={high:"High risk",needs_review:"Needs review",check:"Looks standard",none:"Other clause"};
+const SOURCE_NOTES={
+  llm:"Draft explanation (based on an unverified reference — not legal authority)",
+  fixed_tip:"Fixed general tip (LLM unavailable or draft rejected by reviewer)",
+  classifier:"Fixed general tip (no LLM call made)"
+};
+let lastClauses=[];
+
+$("file").onchange=()=>{$("clear-file").style.display=$("file").files[0]?"inline-block":"none"};
+$("clear-file").onclick=()=>{$("file").value="";$("clear-file").style.display="none"};
+
 $("go").onclick=async()=>{
-  const out=$("out"),f=$("file").files[0];
+  const out=$("out"),sum=$("summary"),f=$("file").files[0];
+  $("email-box").style.display="none";
+  $("draft-email").style.display="none";
+  $("copy-status").textContent="";
   if(f&&f.size>3e6){out.textContent="Choose a PDF under 3 MB.";return}
-  out.textContent="Checking…";
+  sum.textContent="Checking…";out.textContent="";$("go").disabled=true;
   try{
     const body=f?{pdf:await b64(f)}:{text:$("text").value};
     const res=await fetch("",{method:"POST",body:JSON.stringify(body)});
-    const data=await res.json();out.textContent="";
-    if(data.error){out.textContent=data.error;return}
-    for(const c of data.clauses){
-      const a=add(out,"article","");a.className=c.risk;
+    const data=await res.json();
+    if(data.error){sum.textContent="";out.textContent=data.error;return}
+    lastClauses=data.clauses||[];
+    const counts={high:0,needs_review:0,check:0,none:0};
+    for(const c of lastClauses){counts[c.risk]=(counts[c.risk]||0)+1}
+    const m=data.meta||{};
+    let s=`Checked ${lastClauses.length} clause(s): ${counts.high} high risk, ${counts.needs_review} needs review, ${counts.check} looks standard, ${counts.none} other.`;
+    if(m.truncated){s+=` (Limit reached: analyzed first ${m.analyzed_clauses} of ${m.total_clauses} clauses.)`}
+    if(m.llm_enabled){s+=` AI explanations used: ${m.llm_clauses_used}/${m.llm_clauses_limit} clause(s).`}
+    sum.textContent=s;
+
+    for(const c of lastClauses){
+      const risk=LABELS[c.risk]?c.risk:"none";
+      const a=add(out,"article","",risk);
+      const head=add(a,"div","","card-head");
+      add(head,"span",LABELS[risk],"badge "+risk);
+      add(head,"span",c.type);
+      if(typeof c.confidence==="number"){
+        add(head,"span",`· confidence ${Math.round(c.confidence*100)}%`);
+      }
       add(a,"mark",c.text);
-      add(a,"small",c.type+(c.risk==="high"?" (risky): ":": ")+c.tip);
+      add(a,"span",c.tip,"explain");
+      const srcNote=SOURCE_NOTES[c.source]||"General tip";
+      add(a,"span",srcNote+" · Information only, not legal advice.","source-note");
     }
-  }catch(e){out.textContent="The check failed. Try again."}
+
+    const flagged=lastClauses.filter(c=>c.risk==="high"||c.risk==="needs_review");
+    if(flagged.length>0){$("draft-email").style.display="inline-block"}
+  }catch(e){
+    sum.textContent="";out.textContent="The check failed. Try again.";
+  }finally{
+    $("go").disabled=false;
+  }
+};
+
+$("draft-email").onclick=()=>{
+  const flagged=lastClauses.filter(c=>c.risk==="high"||c.risk==="needs_review");
+  const lines=[
+    "Subject: Clarifications on a few clauses in the rent agreement",
+    "",
+    "Hello,",
+    "",
+    "Thank you for sharing the draft rent agreement. Before signing, could we please discuss and clarify the following clauses?",
+    ""
+  ];
+  flagged.forEach((c,i)=>{
+    const excerpt=c.text.length>200?c.text.slice(0,200).trim()+"…":c.text;
+    lines.push(`${i+1}. [${LABELS[c.risk]}] ${c.type}`);
+    lines.push(`   Clause: "${excerpt}"`);
+    lines.push(`   Suggestion: ${c.tip}`);
+    lines.push("");
+  });
+  lines.push("Please let me know what works for you so we can finalize the agreement.");
+  lines.push("");
+  lines.push("Best regards,");
+  lines.push("[Your Name]");
+  $("email-text").value=lines.join("\n");
+  $("email-box").style.display="block";
+  $("copy-status").textContent="";
+  $("email-box").scrollIntoView({behavior:"smooth"});
+};
+
+$("copy-email").onclick=async()=>{
+  const el=$("email-text");
+  try{
+    await navigator.clipboard.writeText(el.value);
+    $("copy-status").textContent="Copied!";
+  }catch(e){
+    el.select();document.execCommand("copy");
+    $("copy-status").textContent="Copied!";
+  }
 };
 </script></body></html>

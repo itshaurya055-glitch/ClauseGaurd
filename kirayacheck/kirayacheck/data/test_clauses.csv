@@ -1,3 +1,1 @@
-id,agreement_id,clause_text,type,risk
-1,A01,"The security deposit shall be forfeited if the tenant leaves early.",Deposit,high
-2,A01,"Either party may end this agreement with one month notice.",Notice period,check
+id,agreement_id,clause_text,type,risk,source_url

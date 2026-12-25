@@ -1,0 +1,9 @@
+{
+  "confidence_threshold": 0.9,
+  "selected_on": "validation_holdout_only (98 synthetic rows, seed=42)",
+  "criterion": "max error-detection F1 subject to coverage >= 60%",
+  "val_coverage": 0.6633,
+  "val_kept_accuracy": 0.9077,
+  "val_errors_caught": 0.6471,
+  "flag_f1": 0.44
+}
