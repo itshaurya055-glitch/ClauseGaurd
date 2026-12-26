@@ -1,0 +1,32 @@
+# AWS / SAM
+.aws-sam/
+samconfig.toml
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Frontend build & deps
+frontend/node_modules/
+frontend/dist/
+
+# Large training checkpoints & duplicate model archives
+# (Active production model lives in model/)
+training/best/
+training/best_v2/
+model_v1/
+model_v2/
+backups/
+
+# OS / misc
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,12 @@
+.git/
+.aws-sam/
+frontend/node_modules/
+frontend/dist/
+training/
+data/
+tests/
+**/__pycache__/
+*.pyc
+.env
+*.md
+samconfig.toml

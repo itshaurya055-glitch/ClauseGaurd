@@ -1,0 +1,145 @@
+{
+  "Deposit": {
+    "status": "unverified",
+    "summary": "Under the Model Tenancy Act, 2021 (a suggestive framework for states), security deposits for residential premises are capped at two months' rent and refunded at vacant handover after permissible deductions for unpaid rent or damage beyond normal wear and tear. Under Section 74 of the Indian Contract Act, 1872, a forfeiture or penalty clause only allows reasonable compensation up to the named amount rather than automatic punitive forfeiture. Rules vary by state law.",
+    "key_points": [
+      "Model Tenancy Act, 2021 caps residential security deposits at two months' rent (subject to state adoption).",
+      "Refund is due on vacant handover after permissible deductions for unpaid dues or damage beyond normal wear and tear.",
+      "Under Section 74 of the Indian Contract Act, 1872, penalty or forfeiture clauses generally entitle a party only to reasonable compensation, not automatic forfeiture."
+    ],
+    "suggested_action": "Ask for a written list of allowed deductions, supporting bills/receipts, and a fixed refund deadline.",
+    "sources": [
+      {
+        "title": "Model Tenancy Act, 2021 — Ministry of Housing and Urban Affairs (MoHUA)",
+        "url": "https://mohua.gov.in/"
+      },
+      {
+        "title": "Indian Contract Act, 1872 — Section 74 (India Code)",
+        "url": "https://www.indiacode.nic.in/"
+      },
+      {
+        "title": "Model Tenancy Act, 2021 — PRS Legislative Research summary",
+        "url": "https://prsindia.org/"
+      }
+    ]
+  },
+  "Lock-in": {
+    "status": "unverified",
+    "summary": "Lock-in periods are governed by contract terms and state tenancy laws. Under Section 74 of the Indian Contract Act, 1872, when a contract names a penalty or liquidated damages sum for early exit, a party is generally entitled only to reasonable compensation not exceeding that sum, rather than automatic recovery of the full remaining term regardless of actual loss. Symmetry between landlord and tenant depends on the signed agreement.",
+    "key_points": [
+      "One-sided lock-in clauses are contractual rather than mandated by statute; negotiate mutual terms before signing.",
+      "Under Section 74 of the Indian Contract Act, 1872, early-exit penalty sums act as a ceiling for reasonable compensation, not guaranteed windfall damages.",
+      "Exact enforceability depends on actual loss proved and applicable state law."
+    ],
+    "suggested_action": "Ask for a mutual lock-in period with a reasonable break clause or replacement-tenant option.",
+    "sources": [
+      {
+        "title": "Indian Contract Act, 1872 — Section 74 (India Code)",
+        "url": "https://www.indiacode.nic.in/"
+      },
+      {
+        "title": "Model Tenancy Act, 2021 — Ministry of Housing and Urban Affairs (MoHUA)",
+        "url": "https://mohua.gov.in/"
+      }
+    ]
+  },
+  "Notice period": {
+    "status": "unverified",
+    "summary": "Where no written contract specifies otherwise, Section 106 of the Transfer of Property Act, 1882 treats residential leases as month-to-month, terminable by either party on 15 days' written notice counted from receipt. Written agreements may set a different notice period, which should be signed, clear, and delivered by a verifiable mode.",
+    "key_points": [
+      "Default statutory rule under Section 106 of the Transfer of Property Act, 1882 (absent contrary written contract) is 15 days' written notice by either party for non-agricultural/non-manufacturing leases.",
+      "Notice must be in writing and runs from the date of receipt.",
+      "Long asymmetric notice obligations written into an agreement generally override the default unless barred by state tenancy law."
+    ],
+    "suggested_action": "Ask for an equal written notice period for both landlord and tenant and specify accepted delivery modes such as email or registered post.",
+    "sources": [
+      {
+        "title": "Transfer of Property Act, 1882 — Section 106 (India Code)",
+        "url": "https://www.indiacode.nic.in/"
+      },
+      {
+        "title": "Model Tenancy Act, 2021 — Ministry of Housing and Urban Affairs (MoHUA)",
+        "url": "https://mohua.gov.in/"
+      }
+    ]
+  },
+  "Rent increase": {
+    "status": "unverified",
+    "summary": "Under the Model Tenancy Act, 2021 framework, rent revision must follow the terms agreed in the written tenancy agreement and should not be hiked arbitrarily mid-term. The framework generally calls for three months' prior written notice before implementing a rent revision (subject to state adoption and agreement terms).",
+    "key_points": [
+      "Under the Model Tenancy Act, 2021 framework, rent revision follows the written agreement rather than unilateral mid-term hikes.",
+      "The framework provides for advance written notice (three months) before revising rent.",
+      "Rules differ across states depending on whether a state adopted the Model Tenancy Act or applies its own rent control act."
+    ],
+    "suggested_action": "Ask for a fixed annual escalation percentage, no mid-term increases, and clear advance written notice before renewal.",
+    "sources": [
+      {
+        "title": "Model Tenancy Act, 2021 — Ministry of Housing and Urban Affairs (MoHUA)",
+        "url": "https://mohua.gov.in/"
+      },
+      {
+        "title": "Press Information Bureau — Model Tenancy Act, 2021",
+        "url": "https://pib.gov.in/"
+      }
+    ]
+  },
+  "Maintenance": {
+    "status": "unverified",
+    "summary": "Under the Model Tenancy Act, 2021 framework, landlords are generally responsible for major structural repairs while tenants handle day-to-day routine upkeep. Under Section 108 of the Transfer of Property Act, 1882 (subject to contract), if a landlord fails to carry out repairs they are bound to make within a reasonable time, the tenant may carry them out and deduct the expense from rent.",
+    "key_points": [
+      "Model Tenancy Act, 2021 separates landlord-paid structural repairs from tenant-paid routine day-to-day maintenance.",
+      "Under Section 108 of the Transfer of Property Act, 1882 (absent contrary contract), tenants can deduct the cost of landlord-bound repairs if neglected after notice.",
+      "Landlords should give advance notice (24 hours in the Model Tenancy Act framework) before entering for non-emergency repairs."
+    ],
+    "suggested_action": "Specify clearly in writing that structural, concealed plumbing, and major electrical repairs are the landlord's responsibility.",
+    "sources": [
+      {
+        "title": "Transfer of Property Act, 1882 — Section 108 (India Code)",
+        "url": "https://www.indiacode.nic.in/"
+      },
+      {
+        "title": "Model Tenancy Act, 2021 — Ministry of Housing and Urban Affairs (MoHUA)",
+        "url": "https://mohua.gov.in/"
+      }
+    ]
+  },
+  "Termination": {
+    "status": "unverified",
+    "summary": "Under the Model Tenancy Act, 2021 framework, eviction and termination require defined grounds (such as unpaid rent for more than two months, misuse, or unauthorized sub-letting) and due process through Rent Authorities, Rent Courts, or Rent Tribunals rather than arbitrary self-help lockouts. Default lease rules under Section 106 of the Transfer of Property Act, 1882 also require written notice absent contrary agreement.",
+    "key_points": [
+      "The Model Tenancy Act, 2021 lists specific grounds for eviction and uses formal Rent Authority / Rent Court / Rent Tribunal processes.",
+      "Unilateral eviction without written reasons, cure periods, or legal process conflicts with standard tenant-protection frameworks.",
+      "Applicable eviction grounds depend on your state's enacted tenancy law."
+    ],
+    "suggested_action": "Ask for written reasons, a defined cure period to fix any breach, and confirmation that termination follows due legal process.",
+    "sources": [
+      {
+        "title": "Model Tenancy Act, 2021 — Ministry of Housing and Urban Affairs (MoHUA)",
+        "url": "https://mohua.gov.in/"
+      },
+      {
+        "title": "Transfer of Property Act, 1882 — Section 106 (India Code)",
+        "url": "https://www.indiacode.nic.in/"
+      },
+      {
+        "title": "Model Tenancy Act, 2021 — PRS Legislative Research summary",
+        "url": "https://prsindia.org/"
+      }
+    ]
+  },
+  "Other": {
+    "status": "unverified",
+    "summary": "This clause does not fall into the six core risk categories checked by OpenClause (Deposit, Lock-in, Notice period, Rent increase, Maintenance, Termination). General terms such as subletting, permitted use, stamp duty, registration, and jurisdiction remain governed by the signed agreement, the Registration Act, 1908, and applicable state laws.",
+    "key_points": [
+      "Not one of the 6 core tenancy risk categories analyzed by the classifier.",
+      "Review clauses like indemnity, jurisdiction, utilities, and subletting separately."
+    ],
+    "suggested_action": "Read this clause carefully or verify with a qualified lawyer for state-specific rules.",
+    "sources": [
+      {
+        "title": "Registration Act, 1908 (India Code)",
+        "url": "https://www.indiacode.nic.in/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,195 @@
+=== FIXED PRE-REGISTERED SETTINGS: model=distilbert-base-uncased, epochs=10, lr=5e-05, batch=16, max_len=128, seed=42, device=cpu ===
+Saved merged dataset: C:\Users\ASUS\Desktop\ClauseGaurd\kirayacheck\kirayacheck\training\synthetic_merged_v2.csv (975 rows)
+  Deposit         | check : 75
+  Deposit         | high  : 75
+  Lock-in         | check : 75
+  Lock-in         | high  : 75
+  Maintenance     | check : 75
+  Maintenance     | high  : 75
+  Notice period   | check : 75
+  Notice period   | high  : 75
+  Other           | none  : 75
+  Rent increase   | check : 75
+  Rent increase   | high  : 75
+  Termination     | check : 75
+  Termination     | high  : 75
+
+Split: train=828, val=147 (13 classes)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 100/100 [00:00<00:00, 3314.06it/s]
+[transformers] DistilBertForSequenceClassification LOAD REPORT from: distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_projector.bias    | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_layer_norm.bias   | UNEXPECTED | 
+classifier.weight       | MISSING    | 
+classifier.bias         | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+epoch 0 val F1 0.539
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  5.20it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  5.20it/s]
+epoch 1 val F1 0.748
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.87it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.87it/s]
+epoch 2 val F1 0.826
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.79it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.78it/s]
+epoch 3 val F1 0.803
+epoch 4 val F1 0.834
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  4.04it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  4.04it/s]
+epoch 5 val F1 0.862
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.35it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.35it/s]
+epoch 6 val F1 0.868
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  3.56it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  3.56it/s]
+epoch 7 val F1 0.856
+epoch 8 val F1 0.878
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  4.60it/s]
+Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  4.60it/s]
+epoch 9 val F1 0.863
+Best v2 validation checkpoint: epoch 8 (PyTorch val macro F1 = 0.8783)
+
+Loading weights:   0%|          | 0/104 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 104/104 [00:00<00:00, 3621.54it/s]
+C:\Users\ASUS\Desktop\ClauseGaurd\kirayacheck\kirayacheck\training\train_v2.py:306: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter will be the default. To switch now, set dynamo=True in torch.onnx.export. This new exporter supports features like exporting LLMs with DynamicCache. We encourage you to try it and share feedback to help improve the experience. Learn more about the new export logic: https://pytorch.org/docs/stable/onnx_dynamo.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html.
+  torch.onnx.export(
+C:\Users\ASUS\AppData\Local\Programs\Python\Python312\Lib\site-packages\transformers\masking_utils.py:208: TracerWarning: Converting a tensor to a Python boolean might cause the trace to be incorrect. We can't record the data flow of Python values, so this value will be treated as a constant in the future. This means that the trace might not generalize to other inputs!
+  if (padding_length := kv_length + kv_offset - attention_mask.shape[-1]) > 0:
+C:\Users\ASUS\AppData\Local\Programs\Python\Python312\Lib\site-packages\transformers\masking_utils.py:633: TracerWarning: torch.tensor results are registered as constants in the trace. You can safely ignore this warning if you use this function to create tensors out of constant variables that would be the same every time you call this function. In any other case, this might cause the trace to be incorrect.
+  mask = torch.where(mask, torch.tensor(0.0, device=mask.device, dtype=dtype), min_dtype)
+C:\Users\ASUS\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\onnx\_internal\torchscript_exporter\symbolic_opset9.py:5353: UserWarning: Exporting aten::index operator of advanced indexing in opset 17 is achieved by combination of multiple ONNX operators, including Reshape, Transpose, Concat, and Gather. If indices include negative values, the exported graph will produce incorrect results.
+  warnings.warn(
+WARNING:root:Please consider to run pre-processing before quantization. Refer to example: https://github.com/microsoft/onnxruntime-inference-examples/blob/main/quantization/image_classification/cpu/ReadMe.md 
+
+--- v2 threshold sweep (VALIDATION HOLDOUT ONLY) ---
+  thr   cov% flagged  kept_acc  err_caught%  flag_F1
+ 0.50   90.5      14     0.865        10.0%    0.118
+ 0.60   87.8      18     0.868        15.0%    0.158
+ 0.70   84.4      23     0.887        30.0%    0.279
+ 0.75   83.7      24     0.894        35.0%    0.318
+ 0.80   82.3      26     0.901        40.0%    0.348
+ 0.85   80.3      29     0.907        45.0%    0.367
+ 0.88   78.9      31     0.914        50.0%    0.392
+ 0.90   76.2      35     0.911        50.0%    0.364
+ 0.92   74.8      37     0.918        55.0%    0.386
+ 0.95   70.7      43     0.933        65.0%    0.413
+
+Saved model_v2/threshold.json: {"confidence_threshold": 0.95, "selected_on": "v2_validation_holdout_only (147 synthetic rows, seed=42)", "criterion": "max error-detection F1 subject to coverage >= 60%", "val_coverage": 0.7075, "val_kept_accuracy": 0.9327, "val_errors_caught": 0.65, "flag_f1": 0.4127}
+
+==================== VALIDATION HOLDOUT (v2 synthetic, includes true high-risk) (147 rows) ====================
+True label counts: {'Deposit|check': 11, 'Deposit|high': 11, 'Lock-in|check': 11, 'Lock-in|high': 12, 'Maintenance|check': 11, 'Maintenance|high': 11, 'Notice period|check': 12, 'Notice period|high': 12, 'Other|none': 11, 'Rent increase|check': 11, 'Rent increase|high': 12, 'Termination|check': 11, 'Termination|high': 11}
+
+[RULES ONLY (updated src/rules.py)]
+  Coverage: 100.0% (147/147) | Accuracy: 0.4354 (64/147) | Macro F1: 0.4176 | Weighted F1: 0.4161
+  True high-risk: 69 | Missed high-risk: 43/69 | False high-risk alarms: 11
+  Per-label predicted counts: {'Deposit|check': 9, 'Deposit|high': 13, 'Lock-in|check': 15, 'Lock-in|high': 6, 'Maintenance|check': 4, 'Maintenance|high': 5, 'Notice period|check': 26, 'Notice period|high': 7, 'Other|none': 42, 'Rent increase|check': 5, 'Rent increase|high': 1, 'Termination|check': 9, 'Termination|high': 5}
+
+[v1 MODEL-ONLY (model/)]
+  Coverage: 100.0% (147/147) | Accuracy: 0.8299 (122/147) | Macro F1: 0.8262 | Weighted F1: 0.8263
+  True high-risk: 69 | Missed high-risk: 14/69 | False high-risk alarms: 5
+  Per-label predicted counts: {'Deposit|check': 14, 'Deposit|high': 7, 'Lock-in|check': 15, 'Lock-in|high': 13, 'Maintenance|check': 10, 'Maintenance|high': 12, 'Notice period|check': 15, 'Notice period|high': 11, 'Other|none': 11, 'Rent increase|check': 11, 'Rent increase|high': 12, 'Termination|check': 11, 'Termination|high': 5}
+
+[v1 + HYBRID (thr=0.9)]
+  Coverage: 77.6% (114/147) | Flagged needs_review: 33/147 [rule_disagree=16, low_conf=18]
+  Kept accuracy: 0.9474 (108/114) | Kept macro F1: 0.9412 | Errors caught: 19/25 (76.0%)
+  True high-risk: 69 | Missed high-risk (unflagged auto): 3/69 | False high-risk alarms (auto-shown high): 2 (raw before guard: 5)
+  Per-label output counts: {'Deposit|check': 6, 'Deposit|high': 7, 'Lock-in|check': 8, 'Lock-in|high': 12, 'Maintenance|check': 7, 'Maintenance|high': 11, 'Notice period|check': 10, 'Notice period|high': 7, 'Other|none': 11, 'Rent increase|check': 10, 'Rent increase|high': 10, 'Termination|check': 10, 'Termination|high': 5, 'needs_review': 33}
+
+[v2 MODEL-ONLY (model_v2/)]
+  Coverage: 100.0% (147/147) | Accuracy: 0.8639 (127/147) | Macro F1: 0.8639 | Weighted F1: 0.8641
+  True high-risk: 69 | Missed high-risk: 6/69 | False high-risk alarms: 8
+  Per-label predicted counts: {'Deposit|check': 13, 'Deposit|high': 8, 'Lock-in|check': 9, 'Lock-in|high': 16, 'Maintenance|check': 9, 'Maintenance|high': 13, 'Notice period|check': 9, 'Notice period|high': 12, 'Other|none': 12, 'Rent increase|check': 16, 'Rent increase|high': 9, 'Termination|check': 8, 'Termination|high': 13}
+
+[v2 + HYBRID (thr=0.95)]
+  Coverage: 70.7% (104/147) | Flagged needs_review: 43/147 [rule_disagree=10, low_conf=36]
+  Kept accuracy: 0.9327 (97/104) | Kept macro F1: 0.9308 | Errors caught: 13/20 (65.0%)
+  True high-risk: 69 | Missed high-risk (unflagged auto): 1/69 | False high-risk alarms (auto-shown high): 3 (raw before guard: 8)
+  Per-label output counts: {'Deposit|check': 5, 'Deposit|high': 8, 'Lock-in|check': 7, 'Lock-in|high': 11, 'Maintenance|check': 3, 'Maintenance|high': 9, 'Notice period|check': 7, 'Notice period|high': 11, 'Other|none': 8, 'Rent increase|check': 12, 'Rent increase|high': 7, 'Termination|check': 6, 'Termination|high': 10, 'needs_review': 43}
+
+==================== REAL SET 1: candidate.csv (cleaned residential templates) (118 rows) ====================
+True label counts: {'Deposit|check': 13, 'Lock-in|check': 6, 'Maintenance|check': 10, 'Notice period|check': 4, 'Other|none': 73, 'Rent increase|check': 2, 'Termination|check': 10}
+
+[RULES ONLY (updated src/rules.py)]
+  Coverage: 100.0% (118/118) | Accuracy: 0.7627 (90/118) | Macro F1: 0.5115 | Weighted F1: 0.7906
+  True high-risk: 0 | Missed high-risk: 0/0 | False high-risk alarms: 7
+  Per-label predicted counts: {'Deposit|check': 6, 'Deposit|high': 4, 'Lock-in|check': 7, 'Maintenance|check': 6, 'Maintenance|high': 2, 'Notice period|check': 12, 'Notice period|high': 1, 'Other|none': 68, 'Rent increase|check': 2, 'Termination|check': 10}
+
+[v1 MODEL-ONLY (model/)]
+  Coverage: 100.0% (118/118) | Accuracy: 0.7203 (85/118) | Macro F1: 0.4690 | Weighted F1: 0.7506
+  True high-risk: 0 | Missed high-risk: 0/0 | False high-risk alarms: 4
+  Per-label predicted counts: {'Deposit|check': 15, 'Lock-in|check': 5, 'Lock-in|high': 2, 'Maintenance|check': 14, 'Maintenance|high': 1, 'Notice period|check': 9, 'Other|none': 50, 'Rent increase|check': 10, 'Termination|check': 11, 'Termination|high': 1}
+
+[v1 + HYBRID (thr=0.9)]
+  Coverage: 54.2% (64/118) | Flagged needs_review: 54/118 [rule_disagree=6, low_conf=49]
+  Kept accuracy: 0.7969 (51/64) | Kept macro F1: 0.6884 | Errors caught: 20/33 (60.6%)
+  True high-risk: 0 | Missed high-risk (unflagged auto): 0/0 | False high-risk alarms (auto-shown high): 1 (raw before guard: 4)
+  Per-label output counts: {'Deposit|check': 7, 'Lock-in|check': 3, 'Maintenance|check': 8, 'Notice period|check': 7, 'Other|none': 28, 'Rent increase|check': 5, 'Termination|check': 5, 'Termination|high': 1, 'needs_review': 54}
+
+[v2 MODEL-ONLY (model_v2/)]
+  Coverage: 100.0% (118/118) | Accuracy: 0.7881 (93/118) | Macro F1: 0.4769 | Weighted F1: 0.8209
+  True high-risk: 0 | Missed high-risk: 0/0 | False high-risk alarms: 6
+  Per-label predicted counts: {'Deposit|check': 11, 'Deposit|high': 3, 'Lock-in|check': 7, 'Maintenance|check': 14, 'Maintenance|high': 1, 'Notice period|check': 8, 'Notice period|high': 1, 'Other|none': 58, 'Rent increase|check': 7, 'Termination|check': 7, 'Termination|high': 1}
+
+[v2 + HYBRID (thr=0.95)]
+  Coverage: 43.2% (51/118) | Flagged needs_review: 67/118 [rule_disagree=5, low_conf=63]
+  Kept accuracy: 0.8824 (45/51) | Kept macro F1: 0.7842 | Errors caught: 19/25 (76.0%)
+  True high-risk: 0 | Missed high-risk (unflagged auto): 0/0 | False high-risk alarms (auto-shown high): 1 (raw before guard: 6)
+  Per-label output counts: {'Deposit|check': 5, 'Lock-in|check': 4, 'Maintenance|check': 5, 'Notice period|check': 7, 'Notice period|high': 1, 'Other|none': 22, 'Rent increase|check': 4, 'Termination|check': 3, 'needs_review': 67}
+
+==================== REAL SET 2: pilot_commercial.csv (LAWCA-001 pilot) (92 rows) ====================
+True label counts: {'Deposit|check': 7, 'Lock-in|check': 3, 'Maintenance|check': 8, 'Notice period|check': 1, 'Other|none': 62, 'Rent increase|check': 1, 'Termination|check': 10}
+
+[RULES ONLY (updated src/rules.py)]
+  Coverage: 100.0% (92/92) | Accuracy: 0.7500 (69/92) | Macro F1: 0.4311 | Weighted F1: 0.7877
+  True high-risk: 0 | Missed high-risk: 0/0 | False high-risk alarms: 7
+  Per-label predicted counts: {'Deposit|check': 3, 'Deposit|high': 4, 'Lock-in|check': 4, 'Maintenance|check': 3, 'Maintenance|high': 2, 'Notice period|check': 7, 'Notice period|high': 1, 'Other|none': 60, 'Rent increase|check': 1, 'Termination|check': 7}
+
+[v1 MODEL-ONLY (model/)]
+  Coverage: 100.0% (92/92) | Accuracy: 0.8043 (74/92) | Macro F1: 0.6537 | Weighted F1: 0.8208
+  True high-risk: 0 | Missed high-risk: 0/0 | False high-risk alarms: 1
+  Per-label predicted counts: {'Deposit|check': 8, 'Lock-in|check': 2, 'Maintenance|check': 10, 'Notice period|check': 5, 'Notice period|high': 1, 'Other|none': 56, 'Rent increase|check': 1, 'Termination|check': 9}
+
+[v1 + HYBRID (thr=0.9)]
+  Coverage: 59.8% (55/92) | Flagged needs_review: 37/92 [rule_disagree=6, low_conf=31]
+  Kept accuracy: 0.9455 (52/55) | Kept macro F1: 0.8314 | Errors caught: 15/18 (83.3%)
+  True high-risk: 0 | Missed high-risk (unflagged auto): 0/0 | False high-risk alarms (auto-shown high): 0 (raw before guard: 1)
+  Per-label output counts: {'Deposit|check': 3, 'Lock-in|check': 2, 'Maintenance|check': 4, 'Notice period|check': 2, 'Other|none': 39, 'Rent increase|check': 1, 'Termination|check': 4, 'needs_review': 37}
+
+[v2 MODEL-ONLY (model_v2/)]
+  Coverage: 100.0% (92/92) | Accuracy: 0.7935 (73/92) | Macro F1: 0.7049 | Weighted F1: 0.8056
+  True high-risk: 0 | Missed high-risk: 0/0 | False high-risk alarms: 0
+  Per-label predicted counts: {'Deposit|check': 7, 'Lock-in|check': 2, 'Maintenance|check': 11, 'Notice period|check': 4, 'Other|none': 55, 'Rent increase|check': 2, 'Termination|check': 11}
+
+[v2 + HYBRID (thr=0.95)]
+  Coverage: 65.2% (60/92) | Flagged needs_review: 32/92 [rule_disagree=6, low_conf=26]
+  Kept accuracy: 0.9500 (57/60) | Kept macro F1: 0.9107 | Errors caught: 16/19 (84.2%)
+  True high-risk: 0 | Missed high-risk (unflagged auto): 0/0 | False high-risk alarms (auto-shown high): 0 (raw before guard: 0)
+  Per-label output counts: {'Deposit|check': 3, 'Lock-in|check': 2, 'Maintenance|check': 6, 'Notice period|check': 3, 'Other|none': 42, 'Rent increase|check': 1, 'Termination|check': 3, 'needs_review': 32}
+
+model_v2/model.onnx size: 67.35 MB

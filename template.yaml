@@ -1,0 +1,156 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Parameters:
+  LlmApiKey:
+    Type: String
+    NoEcho: true
+    Default: ""
+    Description: Optional LLM API key for explaining high-risk clauses. Leave blank to use fixed tips.
+  LlmBaseUrl:
+    Type: String
+    Default: "https://api.openai.com/v1/chat/completions"
+    Description: OpenAI-compatible chat completions endpoint URL.
+  LlmModel:
+    Type: String
+    Default: "gpt-4o-mini"
+    Description: Model name sent to the LLM endpoint.
+  LlmDisableThinking:
+    Type: String
+    Default: "0"
+    AllowedValues: ["0", "1"]
+    Description: Set to 1 for reasoning models that support enable_thinking=false (e.g. NVIDIA NIM Qwen/Nemotron).
+  LlmTimeout:
+    Type: String
+    Default: "25"
+    Description: Per-call LLM HTTP timeout in seconds (1-60).
+  LlmExplainScope:
+    Type: String
+    Default: "all"
+    AllowedValues: ["all", "high_only"]
+    Description: Explain all clauses (up to MAX_LLM_CLAUSES) or only high-risk clauses.
+  SupportEmail:
+    Type: String
+    NoEcho: true
+    Default: ""
+    Description: Verified AWS SES recipient address for support form messages (never exposed to frontend).
+  SupportFromEmail:
+    Type: String
+    Default: ""
+    Description: Verified AWS SES sender address (defaults to SupportEmail if blank).
+Resources:
+  UserPool:
+    Type: AWS::Cognito::UserPool
+    Properties:
+      UserPoolName: !Sub "${AWS::StackName}-users"
+      UsernameAttributes:
+        - email
+      AutoVerifiedAttributes:
+        - email
+      AccountRecoverySetting:
+        RecoveryMechanisms:
+          - Name: verified_email
+            Priority: 1
+      UserAttributeUpdateSettings:
+        AttributesRequireVerificationBeforeUpdate:
+          - email
+      Policies:
+        PasswordPolicy:
+          MinimumLength: 8
+          RequireUppercase: true
+          RequireLowercase: true
+          RequireNumbers: true
+          RequireSymbols: false
+          TemporaryPasswordValidityDays: 7
+      EmailConfiguration:
+        EmailSendingAccount: COGNITO_DEFAULT
+      VerificationMessageTemplate:
+        DefaultEmailOption: CONFIRM_WITH_CODE
+        EmailSubject: "OpenClause — Verify your email"
+        EmailMessage: "Welcome to OpenClause — Open every clause before you sign.\n\nYour verification code is: {####}\n\nIf you did not request this account, you can ignore this email."
+      Schema:
+        - Name: email
+          AttributeDataType: String
+          Required: true
+          Mutable: true
+        - Name: name
+          AttributeDataType: String
+          Required: false
+          Mutable: true
+
+  UserPoolClient:
+    Type: AWS::Cognito::UserPoolClient
+    Properties:
+      ClientName: !Sub "${AWS::StackName}-web"
+      UserPoolId: !Ref UserPool
+      GenerateSecret: false
+      PreventUserExistenceErrors: ENABLED
+      EnableTokenRevocation: true
+      ExplicitAuthFlows:
+        - ALLOW_USER_PASSWORD_AUTH
+        - ALLOW_REFRESH_TOKEN_AUTH
+      AccessTokenValidity: 1
+      IdTokenValidity: 1
+      RefreshTokenValidity: 30
+      TokenValidityUnits:
+        AccessToken: hours
+        IdToken: hours
+        RefreshToken: days
+
+  App:
+    Type: AWS::Serverless::Function
+    Properties:
+      PackageType: Image
+      MemorySize: 2048
+      Timeout: 90
+      Policies:
+        - Statement:
+            - Effect: Allow
+              Action:
+                - cognito-idp:SignUp
+                - cognito-idp:ConfirmSignUp
+                - cognito-idp:ResendConfirmationCode
+                - cognito-idp:InitiateAuth
+                - cognito-idp:ForgotPassword
+                - cognito-idp:ConfirmForgotPassword
+                - cognito-idp:GetUser
+                - cognito-idp:GlobalSignOut
+                - cognito-idp:RevokeToken
+              Resource: !GetAtt UserPool.Arn
+            - Effect: Allow
+              Action:
+                - ses:SendEmail
+              Resource: "*"
+      Environment:
+        Variables:
+          LLM_API_KEY: !Ref LlmApiKey
+          LLM_BASE_URL: !Ref LlmBaseUrl
+          LLM_MODEL: !Ref LlmModel
+          LLM_DISABLE_THINKING: !Ref LlmDisableThinking
+          LLM_TIMEOUT: !Ref LlmTimeout
+          LLM_EXPLAIN_SCOPE: !Ref LlmExplainScope
+          COGNITO_USER_POOL_ID: !Ref UserPool
+          COGNITO_CLIENT_ID: !Ref UserPoolClient
+          COGNITO_REGION: !Ref AWS::Region
+          AUTH_COOKIE_SECURE: "1"
+          SUPPORT_EMAIL: !Ref SupportEmail
+          SUPPORT_FROM_EMAIL: !Ref SupportFromEmail
+          SUPPORT_MAX_PER_HOUR: "3"
+          QA_MAX_PER_HOUR: "15"
+          MAX_CLAUSES: "30"
+          MAX_LLM_CLAUSES: "10"
+          MAX_LLM_CALLS: "20"
+          MAX_LLM_WORKERS: "5"
+          MAX_REQUEST_LLM_SECONDS: "60"
+          LAMBDA_DEADLINE_BUFFER_S: "10"
+      FunctionUrlConfig:
+        AuthType: NONE
+    Metadata:
+      Dockerfile: Dockerfile
+      DockerContext: .
+Outputs:
+  Url:
+    Value: !GetAtt AppUrl.FunctionUrl
+  UserPoolId:
+    Value: !Ref UserPool
+  UserPoolClientId:
+    Value: !Ref UserPoolClient

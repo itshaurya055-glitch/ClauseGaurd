@@ -1,0 +1,15 @@
+[
+  "Deposit|check",
+  "Deposit|high",
+  "Lock-in|check",
+  "Lock-in|high",
+  "Maintenance|check",
+  "Maintenance|high",
+  "Notice period|check",
+  "Notice period|high",
+  "Other|none",
+  "Rent increase|check",
+  "Rent increase|high",
+  "Termination|check",
+  "Termination|high"
+]

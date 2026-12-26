@@ -1,0 +1,301 @@
+clause_text,type,risk
+"The Tenant shall pay an interest-free security deposit of three months' rent, which the Landlord may convert to non-refundable advance rent at the Landlord's sole discretion.",Deposit,high
+"The Tenant shall pay a security deposit of two months' rent, which shall be refunded within 60 days of handing over the premises, less documented deductions for unpaid dues.",Deposit,check
+"The Tenant shall pay a security deposit equal to two months' rent, which shall be non-refundable and forfeited in full if the Tenant terminates the agreement before the expiry of the term for any reason whatsoever.",Deposit,high
+The Landlord may deduct from the security deposit any amount deemed necessary for 'wear and tear' without providing an itemised statement or supporting receipts.,Deposit,high
+"The Tenant shall deposit two months' rent as security, refundable without interest upon vacating, subject to deduction of legitimate outstanding charges only.",Deposit,check
+The security deposit of eighteen months' rent shall not be refunded under any circumstances and may be retained by the Landlord as liquidated damages upon termination.,Deposit,high
+"The Landlord shall not be liable to return the security deposit if the Tenant terminates during the lock-in, even if the Landlord re-lets the property immediately.",Deposit,high
+"The security deposit of two months' rent shall be returned within 30 days of vacating, after deducting only proven liabilities such as unpaid rent or utility charges.",Deposit,check
+"The security deposit shall be forfeited in full if the Tenant commits any minor breach of the agreement, however trivial.",Deposit,high
+"The security deposit shall stand forfeited if the Tenant fails to give 7 days' notice before vacating, regardless of whether a replacement tenant is found.",Deposit,high
+"Deductions from the security deposit may be made for repainting, cleaning, and minor repairs at flat rates determined solely by the Landlord.",Deposit,high
+"The Tenant shall pay twelve months' rent as security deposit, refundable only at the Landlord's discretion and not as a matter of right.",Deposit,high
+"The security deposit shall be refunded within 30 days of vacating, less only documented deductions for unpaid rent, utility bills, or damage beyond normal wear and tear.",Deposit,check
+"The security deposit of five months' rent shall be returned within 45 days of vacating, after deducting only proven liabilities such as unpaid rent or utility charges.",Deposit,check
+"The security deposit shall be refunded only after 45 days from handover, and the Landlord may withhold it indefinitely pending an undefined 'final inspection'.",Deposit,high
+"The security deposit shall be refunded within 45 days of vacating, less only documented deductions for unpaid rent, utility bills, or damage beyond normal wear and tear.",Deposit,check
+"The Tenant shall pay ten months' rent as security deposit, refundable only at the Landlord's discretion and not as a matter of right.",Deposit,high
+"The Tenant shall pay a security deposit equal to three months' rent, which shall be non-refundable and forfeited in full if the Tenant terminates the agreement before the expiry of the term for any reason whatsoever.",Deposit,high
+"The Tenant shall pay a refundable interest-free security deposit of two months' rent, repayable within 60 days of vacant handover after deducting only unpaid rent or documented damage beyond normal wear and tear, supported by an itemised statement.",Deposit,check
+"The Tenant shall pay an interest-free security deposit of six months' rent, which the Landlord may convert to non-refundable advance rent at the Landlord's sole discretion.",Deposit,high
+"The Tenant shall pay a security deposit of five months' rent, refundable within 30 days of handover with an itemised statement of any deductions.",Deposit,check
+"The security deposit of eighteen months' rent shall be non-adjustable against the last month's rent, and the Tenant must pay the final month separately.",Deposit,high
+The Landlord shall refund the deposit within 15 days of handover and shall not deduct for normal wear and tear or for redecoration undertaken at the Landlord's own initiative.,Deposit,check
+"The security deposit shall not be treated as advance rent and shall be returned within 30 days of handover after permissible deductions, with an itemised deduction statement provided.",Deposit,check
+"The Tenant shall pay an interest-free security deposit of twelve months' rent, which the Landlord may convert to non-refundable advance rent at the Landlord's sole discretion.",Deposit,high
+"The Tenant shall pay a security deposit of four months' rent, which shall be refunded within 15 days of handing over the premises, less documented deductions for unpaid dues.",Deposit,check
+The Tenant shall pay an additional 'refundable deposit' of ten months' rent that the Landlord may treat as non-refundable at will.,Deposit,high
+The Landlord may retain the security deposit for up to 45 days after termination without stating any reason for the delay.,Deposit,high
+"The Landlord shall return the security deposit within 7 days of vacant possession, deducting only legitimate unpaid dues or documented damage.",Deposit,check
+The Landlord may retain the security deposit for up to 120 days after termination without stating any reason for the delay.,Deposit,high
+"The Landlord shall return the security deposit within 60 days of vacant possession, deducting only legitimate unpaid dues or documented damage.",Deposit,check
+The Landlord may retain the security deposit for up to 90 days after termination without stating any reason for the delay.,Deposit,high
+"The security deposit shall not earn interest and shall be forfeited if the Tenant vacates before three months, even with notice.",Deposit,high
+"The security deposit of twelve months' rent shall be non-adjustable against the last month's rent, and the Tenant must pay the final month separately.",Deposit,high
+"The security deposit shall stand forfeited if the Tenant fails to give 45 days' notice before vacating, regardless of whether a replacement tenant is found.",Deposit,high
+The Tenant agrees to remain for forty-eight months; early termination attracts forfeiture of deposit plus three months' rent as penalty.,Lock-in,high
+"Both parties are locked in for three months; after the lock-in, 45 days' written notice governs termination by either party.",Lock-in,check
+The lock-in period of three months is binding only on the Tenant; the Landlord may reclaim possession at any time with 90 days' written notice.,Lock-in,high
+"Neither party shall vacate or ask the other to vacate during a lock-in of eighteen months; thereafter, 45 days' written notice governs termination.",Lock-in,check
+"Neither party shall vacate or ask the other to vacate during a lock-in of two months; thereafter, 7 days' written notice governs termination.",Lock-in,check
+The Tenant agrees to remain for six months; early termination attracts forfeiture of deposit plus three months' rent as penalty.,Lock-in,high
+"Both parties are locked in for three months; after the lock-in, 60 days' written notice governs termination by either party.",Lock-in,check
+A lock-in of two months applies solely to the Tenant; the Landlord may end the agreement at will on 30 days' notice without penalty.,Lock-in,high
+"A mutual lock-in of two months applies equally; after it ends, 30 days' written notice suffices for either party to terminate.",Lock-in,check
+"The Tenant shall pay rent for the entire two-month lock-in even on early vacation, and the deposit shall be forfeited for early exit.",Lock-in,high
+Neither party may terminate for convenience during a two-month lock-in; post-lock-in termination requires 45 days' written notice.,Lock-in,check
+The lock-in period of thirty months is binding only on the Tenant; the Landlord may reclaim possession at any time with 15 days' written notice.,Lock-in,high
+"A mutual lock-in of three months applies, and early termination by either party during the lock-in shall attract a penalty of one month's rent.",Lock-in,check
+The Tenant agrees to remain for thirty-six months; early termination attracts forfeiture of deposit plus five months' rent as penalty.,Lock-in,high
+"The Tenant shall pay rent for the entire six-month lock-in even on early vacation, and the deposit shall be forfeited for early exit.",Lock-in,high
+Neither party may terminate for convenience during a four-month lock-in; post-lock-in termination requires 60 days' written notice.,Lock-in,check
+"During a lock-in of thirty-six months, neither party may exit, but the Landlord may terminate for convenience with 45 days' notice while the Tenant faces a penalty of ten months' rent.",Lock-in,high
+"During the lock-in period of twelve months, the Tenant cannot terminate for any reason whatsoever, while the Landlord may terminate at pleasure.",Lock-in,high
+"The Tenant shall not vacate the premises during a lock-in period of thirty-six months; any early termination by the Tenant shall require payment of two months' rent as penalty, while the Landlord may terminate at will with 120 days' notice.",Lock-in,high
+The Tenant is bound by a lock-in period of eighteen months commencing from the date of possession; breaking it attracts forfeiture of the entire security deposit plus five months' rent.,Lock-in,high
+A lock-in period of nine months applies equally to both parties; early termination during the lock-in requires mutual written consent or payment of an agreed penalty.,Lock-in,check
+"During the lock-in of two months, the Tenant cannot terminate for any reason, whereas the Landlord may terminate immediately upon 60 days' notice without assigning reasons.",Lock-in,high
+The Tenant agrees to remain for sixty months; early termination attracts forfeiture of deposit plus eighteen months' rent as penalty.,Lock-in,high
+"Both parties are locked in for two months; after the lock-in, 7 days' written notice governs termination by either party.",Lock-in,check
+"During a lock-in of eighteen months, neither party may exit, but the Landlord may terminate for convenience with 60 days' notice while the Tenant faces a penalty of ten months' rent.",Lock-in,high
+"If the Tenant vacates during the forty-eight-month lock-in, the security deposit stands forfeited and the Tenant must pay rent until a new tenant is found.",Lock-in,high
+"During the lock-in period of four months, the Tenant cannot terminate for any reason whatsoever, while the Landlord may terminate at pleasure.",Lock-in,high
+The Tenant agrees to remain for sixty months; early termination attracts forfeiture of deposit plus five months' rent as penalty.,Lock-in,high
+A lock-in of six months applies solely to the Tenant; the Landlord may end the agreement at will on 45 days' notice without penalty.,Lock-in,high
+"A mutual lock-in of four months applies equally; after it ends, 30 days' written notice suffices for either party to terminate.",Lock-in,check
+"During the lock-in of two months, the Tenant cannot terminate for any reason, whereas the Landlord may terminate immediately upon 120 days' notice without assigning reasons.",Lock-in,high
+"The Tenant shall give 30 days' prior written notice before moving out, while the Landlord may direct the Tenant to vacate within 15 days at the Landlord's sole discretion.",Notice period,high
+"Either party may end the tenancy by serving 90 days' written notice to the other party, effective after the lock-in period.",Notice period,check
+"The Tenant must provide 15 days' notice to vacate, whereas the Landlord may terminate by giving 7 days' notice without assigning cause.",Notice period,high
+"Termination by either party requires 90 days' written notice, and the notice period runs from the date of receipt of the notice.",Notice period,check
+"The Tenant shall give 120 days' prior notice before termination, while the Landlord reserves the right to terminate with 30 days' notice at any time during the term.",Notice period,high
+"After the lock-in, either party may terminate by serving 7 days' written notice to the other party in writing.",Notice period,check
+"The Tenant shall serve 30 days' written notice to vacate, but the Landlord may terminate the agreement on 7 days' notice without cause.",Notice period,high
+"The Tenant shall give 45 days' notice before vacating, and the Landlord shall give 45 days' notice before termination.",Notice period,check
+"The Tenant shall not vacate without giving 120 days' written notice, while the Landlord may require the Tenant to leave within 90 days' notice for any reason.",Notice period,high
+"Either party may terminate by giving 45 days' written notice, provided the lock-in period has been completed and all dues are cleared.",Notice period,check
+"The Tenant must give 45 days' notice before moving out, whereas the Landlord may ask the Tenant to leave on 7 days' notice at any time.",Notice period,high
+"After the lock-in period, either party may end the agreement by giving 15 days' written notice to the other party.",Notice period,check
+"The Tenant shall give 60 days' notice before vacating, and the Landlord shall give 60 days' notice before termination.",Notice period,check
+"After the lock-in, either party may terminate by serving 15 days' written notice to the other party in writing.",Notice period,check
+Either party may terminate by serving 120 days' written notice to the other party after completion of the lock-in period.,Notice period,check
+"Termination by either party requires 7 days' written notice, and the notice period runs from the date of receipt of the notice.",Notice period,check
+"The Tenant shall give 120 days' written notice before vacating, and the Landlord shall give 120 days' written notice before asking the Tenant to leave.",Notice period,check
+"The Tenant shall serve 45 days' written notice to vacate, but the Landlord may terminate the agreement on 30 days' notice without cause.",Notice period,high
+The Tenant shall give 30 days' written notice before moving out; the Landlord may ask the Tenant to leave on 15 days' notice for any reason whatsoever.,Notice period,high
+"Either party may end this agreement by giving 30 days' written notice to the other, subject to completion of the lock-in period.",Notice period,check
+Either party may terminate this agreement by giving the other party 7 days' written notice after the lock-in period expires.,Notice period,check
+"The Tenant shall give 90 days' written notice before vacating, and the Landlord shall give 90 days' written notice before asking the Tenant to leave.",Notice period,check
+The Tenant shall give 120 days' written notice before moving out; the Landlord may ask the Tenant to leave on 7 days' notice for any reason whatsoever.,Notice period,high
+"Either party may end this agreement by giving 60 days' written notice to the other, subject to completion of the lock-in period.",Notice period,check
+"The Tenant must serve 60 days' notice before vacating; failure to do so forfeits the deposit, whereas the Landlord may terminate with 30 days' notice.",Notice period,high
+The Tenant and Landlord shall each give 120 days' written notice to terminate the agreement after the minimum term.,Notice period,check
+The Tenant and Landlord shall each give 15 days' written notice to terminate the agreement after the minimum term.,Notice period,check
+"The Tenant must provide 90 days' notice to terminate, but the Landlord may end the tenancy immediately upon 45 days' notice without stating any reason.",Notice period,high
+"The Tenant shall give 45 days' notice before vacating, and the Landlord shall give 45 days' notice to terminate, ensuring symmetry.",Notice period,check
+Either party may terminate by serving 15 days' written notice to the other party after completion of the lock-in period.,Notice period,check
+"The Tenant shall give 90 days' prior written notice before moving out, while the Landlord may direct the Tenant to vacate within 30 days at the Landlord's sole discretion.",Notice period,high
+"Either party may end the tenancy by serving 30 days' written notice to the other party, effective after the lock-in period.",Notice period,check
+"The Tenant shall give 30 days' written notice before vacating, and the Landlord shall give 30 days' written notice before asking the Tenant to leave.",Notice period,check
+Either party may terminate this agreement by giving the other party 45 days' written notice after the lock-in period expires.,Notice period,check
+The Tenant and Landlord shall each give 90 days' written notice to terminate the agreement after the minimum term.,Notice period,check
+"Either party may terminate by giving 7 days' written notice, provided the lock-in period has been completed and all dues are cleared.",Notice period,check
+"After the lock-in period, either party may end the agreement by giving 7 days' written notice to the other party.",Notice period,check
+"There is no ceiling on rent increases, and the Landlord may revise the rent upwards at any time without notice to the Tenant.",Rent increase,high
+Any increase in rent shall be capped at 5% per year and shall apply only after 120 days' written notice to the Tenant.,Rent increase,check
+"The monthly rent shall be subject to revision by the Landlord at any time during the term, by any amount, payable from the next rent due date.",Rent increase,high
+"The rent may be increased once every year by a maximum of 10%, subject to 60 days' prior written notice from the Landlord.",Rent increase,check
+"The Landlord may revise the rent upwards at any time, by any percentage, and the Tenant shall pay the new rent from the immediate next month.",Rent increase,high
+"The rent may be increased once every year by a maximum of 5%, subject to 90 days' prior written notice from the Landlord.",Rent increase,check
+"The Landlord may raise the rent at any time without notice and without any ceiling, and the Tenant must pay the increased amount from the next cycle.",Rent increase,high
+"Any increase in rent shall not exceed 7% per annum, and the Landlord shall give the Tenant 15 days' written notice before implementing it.",Rent increase,check
+"The Landlord may increase the rent without any cap and without giving prior notice, and such increase shall take effect immediately upon intimation.",Rent increase,high
+"Rent shall be escalated by no more than 7% per year, and the Landlord shall intimate the Tenant 60 days in writing before any increase.",Rent increase,check
+The Landlord may increase the rent at any time during the term without any cap or prior intimation to the Tenant.,Rent increase,high
+"The rent may be increased once a year by up to 7%, with 7 days' prior written notice from the Landlord to the Tenant.",Rent increase,check
+"The Landlord may increase the monthly rent at any time during the term by any percentage, without prior notice, and such increase shall be payable from the very next rental cycle.",Rent increase,high
+"Any increase in rent shall not exceed 10% per annum, and the Landlord shall give the Tenant 7 days' written notice before implementing it.",Rent increase,check
+"The rent may be increased once per year by not more than 10%, provided the Landlord gives the Tenant at least 45 days' written notice before the increase takes effect.",Rent increase,check
+The rent shall be liable to upward revision at any time by the Landlord without notice and without any limit on the percentage of increase.,Rent increase,high
+"Any increase in rent shall not exceed 5% per annum, and the Landlord shall give the Tenant 45 days' written notice before implementing it.",Rent increase,check
+"The Landlord may increase the monthly rent at any time by any percentage, payable from the next rental cycle without prior notice.",Rent increase,high
+"The rent shall be increased by no more than 7% per annum, and the Landlord shall notify the Tenant 120 days in writing before the increase.",Rent increase,check
+"The rent may be increased once per year by not more than 7%, provided the Landlord gives the Tenant at least 60 days' written notice before the increase takes effect.",Rent increase,check
+"Any increase in rent shall not exceed 7% per annum, and the Landlord shall give the Tenant 120 days' written notice before implementing it.",Rent increase,check
+Any rent increase shall be limited to 7% per annum and shall take effect only after 45 days' written notice from the Landlord.,Rent increase,check
+"The rent may be increased by the Landlord at any time during the agreement, without prior intimation and without any restriction on the quantum.",Rent increase,high
+"The rent may be revised upward by the Landlord at any time, without limit or notice, and the Tenant shall pay the enhanced rent from the following month.",Rent increase,high
+"The rent may be increased once a year by up to 7%, with 45 days' prior written notice from the Landlord to the Tenant.",Rent increase,check
+"The Landlord may enhance the rent at any time during the agreement without notice, and the Tenant shall pay the increased rent from the next cycle.",Rent increase,high
+"The Landlord may revise the rent once annually by a maximum of 10%, subject to 30 days' prior written notice.",Rent increase,check
+"The rent shall be revised by a maximum of 7% annually, and the Landlord shall notify the Tenant in writing 30 days before the new rent applies.",Rent increase,check
+"The Landlord may increase the rent at will during the term, and the Tenant shall bear the increase from the very next payment date.",Rent increase,high
+"There shall be no cap on rent increases, and the Landlord may enhance the rent at any time without notice to the Tenant.",Rent increase,high
+"The rent may be revised upward by the Landlord at will, without notice and without any restriction on the amount of increase.",Rent increase,high
+"The Tenant shall be responsible for every kind of repair and maintenance, including structural, plumbing, electrical, and painting, at the Tenant's expense.",Maintenance,high
+Day-to-day maintenance and minor repairs are the Tenant's duty; the Landlord is responsible for structural repairs and major capital maintenance.,Maintenance,check
+"All repair and maintenance expenses, including structural repairs, shall be borne by the Tenant without any obligation on the Landlord.",Maintenance,high
+The Tenant shall carry out minor repairs and day-to-day maintenance; the Landlord shall be responsible for structural repairs and major upkeep.,Maintenance,check
+"The Tenant shall perform and pay for all repairs, maintenance, and upkeep, including structural work, without recourse to the Landlord.",Maintenance,high
+"Minor repairs and routine upkeep shall be done by the Tenant at the Tenant's cost, while major structural repairs are the Landlord's responsibility.",Maintenance,check
+"The Tenant shall bear all costs of maintaining the premises, including structural repairs and replacement of fixtures, irrespective of wear and tear.",Maintenance,high
+"The Tenant shall maintain the interior and carry out minor repairs; the Landlord shall maintain the structure, exterior, and major services.",Maintenance,check
+"The Tenant is responsible for the full cost of upkeep, repairs, repainting, and structural maintenance of the property throughout the term.",Maintenance,high
+"The Tenant shall keep the premises clean and carry out minor repairs, while the Landlord shall repair structural defects and maintain the building's main systems.",Maintenance,check
+"The Tenant shall be responsible for all repairs and maintenance of the premises, including structural repairs, at the Tenant's sole cost.",Maintenance,high
+"The Tenant shall take care of minor repairs and day-to-day upkeep, while the Landlord bears the cost of structural repairs.",Maintenance,check
+"The Tenant shall bear all maintenance expenses, including repairs to the building structure, lifts, and common areas, at the Tenant's sole cost.",Maintenance,high
+"The Tenant shall handle minor repairs and day-to-day upkeep, while the Landlord shall maintain the structure, roof, and major installations at the Landlord's cost.",Maintenance,check
+"All maintenance, repair, and replacement costs, including structural and major repairs, shall be borne by the Tenant regardless of cause.",Maintenance,high
+The Tenant bears minor repair and upkeep costs; the Landlord bears structural repairs and repairs arising from causes beyond the Tenant's control.,Maintenance,check
+"The Tenant shall bear the entire cost of all repairs and maintenance, including structural repairs, repainting, plumbing, electrical, and replacement of fixtures, irrespective of the cause or age of the property.",Maintenance,high
+"The Tenant shall be responsible for day-to-day upkeep and minor repairs, while the Landlord shall bear the cost of major structural repairs and repairs not caused by the Tenant's negligence.",Maintenance,check
+"The Tenant shall be solely liable for all repairs, maintenance, painting, and structural upkeep of the premises during the agreement.",Maintenance,high
+Minor repairs and routine upkeep are the Tenant's duty; structural repairs and major maintenance are the Landlord's responsibility.,Maintenance,check
+"The Tenant shall be solely responsible for all maintenance and repairs, including major structural repairs, regardless of whether the damage arises from the Tenant's actions.",Maintenance,high
+"The Tenant shall maintain the premises in good condition and handle minor repairs, whereas the Landlord shall be responsible for structural repairs and major maintenance.",Maintenance,check
+"All repairs, maintenance, painting, plumbing, electrical work, and structural upkeep shall be the Tenant's responsibility and cost, without any obligation on the Landlord.",Maintenance,high
+"The Tenant shall take care of routine maintenance and minor repairs, and the Landlord shall bear the cost of repairs to the building structure and major systems.",Maintenance,check
+"The Tenant shall bear the full cost of maintaining and repairing the property, including structural and major repairs, throughout the term.",Maintenance,high
+"The Tenant shall maintain the premises and handle minor repairs, while the Landlord maintains the structure and major systems.",Maintenance,check
+"All maintenance and repair obligations, including structural upkeep, shall rest with the Tenant regardless of the cause of damage.",Maintenance,high
+Routine maintenance and minor repairs are the Tenant's responsibility; major structural repairs are the Landlord's obligation.,Maintenance,check
+"The Tenant shall carry out and pay for all repairs and maintenance, including structural repairs, irrespective of the cause or the age of the premises.",Maintenance,high
+Routine maintenance and minor repairs shall be the Tenant's responsibility; major structural repairs and ownership-related maintenance shall be the Landlord's.,Maintenance,check
+The Landlord may terminate the agreement at any time without reason on 45 days' notice; the Tenant remains bound for the full term.,Termination,high
+"Either party may end the agreement by giving 30 days' written notice after the lock-in, subject to settlement of all outstanding dues.",Termination,check
+"Either party may end the agreement by giving 7 days' written notice after the lock-in, subject to settlement of all outstanding dues.",Termination,check
+"The Landlord reserves the right to terminate this agreement at will with 7 days' notice, whereas the Tenant may not terminate before expiry under any circumstance.",Termination,high
+"Either party may terminate for material breach after giving 90 days' written notice to cure, or terminate without cause by 7 days' notice post lock-in.",Termination,check
+"The Landlord may terminate the agreement at will by giving 7 days' notice, whereas the Tenant cannot terminate before the term ends even for cause.",Termination,high
+"Either party may terminate this agreement by giving 15 days' written notice after completion of the lock-in period, provided all dues are cleared.",Termination,check
+"The Landlord may terminate at any time by serving 15 days' notice without cause, and the Tenant has no right to terminate before the term ends.",Termination,high
+"Either party may end this agreement by giving 60 days' written notice after completion of the lock-in period, subject to clearance of dues.",Termination,check
+"The Landlord may end this agreement at any time without reason on 90 days' notice, while the Tenant is locked in for the full term with no exit right.",Termination,high
+"Either party may terminate for cause by giving 15 days' written notice to remedy the breach, or without cause by giving 120 days' notice after the lock-in.",Termination,check
+"The Landlord may terminate at any time by serving 30 days' notice without assigning any reason, and the Tenant has no right to early termination.",Termination,high
+"Either party may terminate for material breach after 30 days' written notice to cure, or without cause by 60 days' notice post lock-in.",Termination,check
+"The Landlord may end the agreement at will on 30 days' notice without cause, whereas the Tenant remains bound for the full term.",Termination,high
+"Either party may end the agreement by serving 7 days' written notice after the lock-in period, subject to settlement of all dues.",Termination,check
+"The Landlord reserves the right to terminate this agreement at will with 15 days' notice, whereas the Tenant may not terminate before expiry under any circumstance.",Termination,high
+"Either party may terminate for material breach after giving 90 days' written notice to cure, or terminate without cause by 45 days' notice post lock-in.",Termination,check
+"Either party may end this agreement by giving 45 days' written notice after completion of the lock-in period, subject to clearance of dues.",Termination,check
+"The Landlord may terminate this agreement at will on 120 days' notice without cause, while the Tenant is locked in for the full term.",Termination,high
+"Either party may terminate by giving 120 days' written notice after the lock-in period, provided all outstanding dues are cleared.",Termination,check
+"The Landlord may end the tenancy at any time without reason on 7 days' notice, and the Tenant cannot terminate before expiry.",Termination,high
+"Either party may terminate for breach by 90 days' written notice to cure, or without cause by serving 7 days' notice after lock-in.",Termination,check
+"Either party may terminate for cause by giving 45 days' written notice to remedy the breach, or without cause by giving 7 days' notice after the lock-in.",Termination,check
+"The Landlord reserves the right to terminate this agreement at will with 30 days' notice, whereas the Tenant may not terminate before expiry under any circumstance.",Termination,high
+"Either party may terminate for material breach after giving 30 days' written notice to cure, or terminate without cause by 90 days' notice post lock-in.",Termination,check
+"The Landlord may end the agreement at will on 7 days' notice without cause, whereas the Tenant remains bound for the full term.",Termination,high
+"Either party may end the agreement by serving 90 days' written notice after the lock-in period, subject to settlement of all dues.",Termination,check
+"The Landlord may terminate this agreement at any time without assigning any reason by giving 90 days' notice, while the Tenant has no right to terminate before the expiry of the term under any circumstances.",Termination,high
+"Either party may terminate this agreement for material breach by giving 7 days' written notice to cure, or without cause by giving 45 days' written notice after the lock-in period.",Termination,check
+"The Landlord may end the tenancy at any time without reason on 45 days' notice, and the Tenant cannot terminate before expiry.",Termination,high
+"The Landlord may terminate this agreement at any time without assigning any reason on 7 days' notice, while the Tenant cannot exit early.",Termination,high
+"Either party may terminate for breach by giving 45 days' written notice to cure, or without cause by serving 30 days' notice after the lock-in.",Termination,check
+"The Landlord may terminate at any time by serving 120 days' notice without assigning cause, and the Tenant has no corresponding right to early termination.",Termination,high
+Either party may terminate this agreement by serving 15 days' written notice to the other party after the lock-in period has expired.,Termination,check
+"Either party may terminate for breach by 30 days' written notice to cure, or without cause by serving 120 days' notice after lock-in.",Termination,check
+"The Landlord may terminate at any time by serving 90 days' notice without assigning cause, and the Tenant has no corresponding right to early termination.",Termination,high
+Either party may terminate this agreement by serving 120 days' written notice to the other party after the lock-in period has expired.,Termination,check
+"The Landlord may end this agreement at any time without reason on 45 days' notice, while the Tenant is locked in for the full term with no exit right.",Termination,high
+"Either party may terminate for cause by giving 90 days' written notice to remedy the breach, or without cause by giving 60 days' notice after the lock-in.",Termination,check
+"The Landlord may end the agreement at will on 15 days' notice without cause, whereas the Tenant remains bound for the full term.",Termination,high
+"Either party may end the agreement by serving 30 days' written notice after the lock-in period, subject to settlement of all dues.",Termination,check
+"The Landlord may terminate this agreement at any time without assigning any reason on 30 days' notice, while the Tenant cannot exit early.",Termination,high
+"Either party may terminate for breach by giving 60 days' written notice to cure, or without cause by serving 15 days' notice after the lock-in.",Termination,check
+The Landlord may terminate the agreement at any time without reason on 120 days' notice; the Tenant remains bound for the full term.,Termination,high
+"Either party may end the agreement by giving 90 days' written notice after the lock-in, subject to settlement of all outstanding dues.",Termination,check
+"The Landlord may terminate at any time by serving 90 days' notice without assigning any reason, and the Tenant has no right to early termination.",Termination,high
+"Either party may terminate for material breach after 90 days' written notice to cure, or without cause by 45 days' notice post lock-in.",Termination,check
+"The Landlord may terminate this agreement at will by giving 90 days' notice, while the Tenant has no right to terminate before the expiry of the term.",Termination,high
+"The Landlord may terminate this agreement at any time without assigning any reason by giving 30 days' notice, while the Tenant has no right to terminate before the expiry of the term under any circumstances.",Termination,high
+"The Landlord reserves the right to terminate this agreement at will with 60 days' notice, whereas the Tenant may not terminate before expiry under any circumstance.",Termination,high
+The Landlord may hold back the security deposit for 180 days after vacating pending unspecified internal audits.,Deposit,high
+Any delay in returning duplicate building access tags empowers the owner to confiscate the full deposit.,Deposit,high
+A flat 40 percent deduction shall be taken from the deposit at move-out even for a short six-month occupancy.,Deposit,high
+"The Tenant shall pay a refundable security deposit of two months' rent, returned within 30 days of handover after settling documented unpaid bills.",Deposit,check
+No automatic repainting deduction applies if the flat is returned cleanly with ordinary wear and tear.,Deposit,check
+The Landlord shall share repair invoices and photographs before adjusting any amount from the security deposit.,Deposit,check
+Any undisputed balance of the security deposit shall be refunded within 15 working days of key handover.,Deposit,check
+The refundable security deposit of three months' rent shall be repaid via bank transfer within 30 days of exit.,Deposit,check
+"Deductions from the deposit are restricted to unpaid rent, utility arrears, and tenant-caused damage beyond fair wear.",Deposit,check
+"If the flat changes ownership during the term, the outgoing Landlord shall transfer the deposit credit to the new owner in writing.",Deposit,check
+Normal fading of paint and minor nail marks shall not be deducted from the Tenant's security deposit.,Deposit,check
+Both parties shall sign a simple move-out deposit settlement sheet listing actual dues and net refund date.,Deposit,check
+The deposit shall not be forfeited merely because the Tenant chooses not to extend the lease after expiry.,Deposit,check
+All utility readings shall be settled jointly at handover so the security deposit can be refunded promptly within 21 days.,Deposit,check
+"If the Landlord delays deposit refund beyond 30 days without documented cause, modest interest shall accrue on the balance.",Deposit,check
+The Tenant alone is locked in for eleven months and owes balance rent for every unexpired month on early exit.,Lock-in,high
+Breaking the six-month lock-in requires paying three months' extra rent plus losing the entire refundable deposit.,Lock-in,high
+No exception to the nine-month lock-in applies even if the Tenant is transferred to another city by their employer.,Lock-in,high
+Early departure inside the lock-in period obliges the Tenant to pay double rent for each remaining lock-in month.,Lock-in,high
+"Notice to vacate cannot be tendered until the full six-month lock-in concludes, extending the stay unnecessarily.",Lock-in,high
+A mutual three-month lock-in applies equally to both Landlord and Tenant during the initial period.,Lock-in,check
+"Both parties agree to a balanced six-month lock-in, after which either side may exit on 30 days' written notice.",Lock-in,check
+There is no lock-in period under this residential agreement; standard one-month notice applies from day one.,Lock-in,check
+A reasonable four-month mutual lock-in prevents sudden disruption for both owner and occupant.,Lock-in,check
+"Should the Tenant need to vacate during the mutual six-month lock-in, a mutually approved substitute tenant waives further penalty.",Lock-in,check
+The initial six-month lock-in does not bar giving 30 days' advance notice during the sixth month.,Lock-in,check
+No lock-in penalty applies if both Landlord and Tenant agree in writing to end the tenancy early.,Lock-in,check
+Any mutual lock-in expires automatically after the initial stay and does not reset on renewal.,Lock-in,check
+"If the flat becomes uninhabitable due to fire or severe structural failure, the lock-in ends without penalty.",Lock-in,check
+Both sides observe a reciprocal 90-day minimum stay before standard 30-day termination notice applies.,Lock-in,check
+"During the agreed three-month mutual lock-in, neither side may demand early termination for convenience.",Lock-in,check
+Early exit during the mutual six-month lock-in is capped at one month's rent rather than the entire remaining term.,Lock-in,check
+"On signing a renewal addendum after month eleven, no fresh lock-in clause shall bind the Tenant.",Lock-in,check
+The agreed four-month lock-in starts on actual key handover rather than the agreement signing date.,Lock-in,check
+"The Tenant must provide 90 days' written notice before moving out, while the Landlord may ask the Tenant to vacate on 15 days' notice.",Notice period,high
+"The Tenant shall give 60 days' prior written notice to vacate, whereas the Landlord may end the tenancy with 10 days' notice.",Notice period,high
+"A 120-day notice is required from the Tenant, while the Landlord may terminate immediately with 7 days' notice.",Notice period,high
+"The Tenant must serve three full months' notice to exit, but the Landlord needs only 14 days' notice to reclaim the flat.",Notice period,high
+"Failure by the Tenant to deliver 60 days' notice triggers forfeiture of two months' rent, while the Landlord may exit on 7 days' notice.",Notice period,high
+The Tenant must give 90 days' written notice starting on the first of the next month; the Landlord may issue 15 days' notice at any time.,Notice period,high
+"Only hand-delivered written notice counts from the Tenant (90 days), while the Landlord may give 10 days' notice via text message.",Notice period,high
+"The Tenant owes 60 days' notice before vacating even after expiry, whereas the Landlord may terminate on 15 days' notice.",Notice period,high
+"Two months' notice is mandatory for the Tenant, while the Landlord may ask the Tenant to vacate on 7 days' notice during renovations.",Notice period,high
+"The Tenant must serve 90 days' notice without adjusting the deposit, whereas the Landlord may end the lease on 15 days' notice.",Notice period,high
+"A 75-day notice applies solely to the Tenant, while the Landlord retains the right to terminate on 10 days' notice.",Notice period,high
+The Tenant must submit 60 days' notice in person; the Landlord may terminate unilaterally on 7 days' verbal intimation.,Notice period,high
+"Three months' written notice binds the Tenant, whereas the Landlord may demand vacation on 15 days' notice upon listing the flat for sale.",Notice period,high
+The Landlord may raise the monthly rent by 20 percent every year without prior tenant consent.,Rent increase,high
+"Upon each renewal, rent automatically escalates by 15 percent regardless of prevailing market rates.",Rent increase,high
+Mid-term rent surcharges up to 18 percent may be imposed whenever property taxes or interest rates rise.,Rent increase,high
+The owner retains sole discretion to revise monthly rent upward twice within any twelve-month period.,Rent increase,high
+"If the Tenant stays past month eleven without signing a new deed, rent automatically increases by 25 percent.",Rent increase,high
+Annual escalation of 15 percent is compulsory and applies retroactively from the renewal month.,Rent increase,high
+The Landlord may announce any revised rent figure seven days before renewal with no upper ceiling.,Rent increase,high
+Monthly rent increases by 12 percent every six months during any extended occupation.,Rent increase,high
+Working from home entitles the Landlord to impose an extra 20 percent monthly rent surcharge unilaterally.,Rent increase,high
+Refusing a discretionary 18 percent rent increase triggers immediate termination without notice.,Rent increase,high
+Monthly rent remains fixed throughout the 11-month term and may rise by at most 5 percent upon mutual renewal.,Rent increase,check
+Any annual rent revision is capped at 8 percent and requires at least 30 days' advance written notice.,Rent increase,check
+Rent escalation upon renewal shall not exceed 6 percent per year and must be confirmed in writing by both parties.,Rent increase,check
+No mid-term rent increase is permitted during the active tenancy agreement.,Rent increase,check
+An annual increase of up to 7 percent applies only when both Landlord and Tenant sign a fresh renewal term.,Rent increase,check
+"If neither party negotiates an increase before expiry, existing rent continues during a short 30-day transition.",Rent increase,check
+Any proposed renewal rent adjustment capped at 5 percent shall be shared 45 days before the end date.,Rent increase,check
+Rent revisions may occur at most once every twelve months and are capped at 10 percent upon mutual consent.,Rent increase,check
+Base monthly rent stays unchanged for the entire initial year with zero unilateral surcharges.,Rent increase,check
+The Tenant must fund complete roof waterproofing and external facade plaster repairs at their own expense.,Maintenance,high
+"All concealed plumbing leaks behind tiled walls, including breaking and retiling, are entirely the Tenant's liability.",Maintenance,high
+"Replacement of aging air conditioners, geysers, and ceiling fans due to normal wear rests solely on the Tenant.",Maintenance,high
+"The Tenant shall pay every society capital repair levy, lift overhaul charge, and building sinking fund bill.",Maintenance,high
+Foundation cracks and terrace drainage reconstruction must be paid entirely by the occupying Tenant.,Maintenance,high
+Even pre-existing faulty electrical wiring discovered after move-in must be rewired at the Tenant's sole expense.,Maintenance,high
+The Tenant must cover full exterior painting assessments raised by the housing society to flat owners.,Maintenance,high
+Major electrical distribution board replacements and earthing upgrades are solely the Tenant's financial burden.,Maintenance,high
+No reimbursement is payable even if the Tenant pays urgently to repair a burst main supply pipe.,Maintenance,high
+Structural damage caused by heavy monsoon seepage through exterior walls must be repaired entirely by the Tenant.,Maintenance,high
+Minor consumables such as fused bulbs and tap washers are handled by the Tenant; structural repairs remain the Landlord's duty.,Maintenance,check
+"The Landlord shall handle major electrical, concealed plumbing, and roof repairs not caused by Tenant negligence.",Maintenance,check
+"For repairs costing above Rs. 2,000, the Tenant shall inform the Landlord in writing so work can be approved and reimbursed.",Maintenance,check
+Pre-existing defects noted in the move-in checklist are excluded from the Tenant's repair obligations.,Maintenance,check
+Society capital expenditure and building sinking fund charges are paid solely by the Landlord.,Maintenance,check
+"If an urgent leak goes unaddressed after written notice, the Tenant may fix it and adjust documented receipts against rent.",Maintenance,check
+"Ordinary fading of wall paint and minor hinge loosening qualify as normal wear and tear, not Tenant damage.",Maintenance,check
+"The Landlord shall ensure geysers, water pumps, and main sockets are in working condition prior to handover.",Maintenance,check
+Both parties shall coordinate timely access for scheduled building maintenance with 24 hours' prior notice.,Maintenance,check
+"Accidental damage caused by the Tenant's misuse is repaired by the Tenant, while structural aging rests with the Landlord.",Maintenance,check
